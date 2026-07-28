@@ -1,3 +1,3 @@
-module go-learning-journey
+module go_learning_journey
 
-go 1.24.5
+go 1.26.5
